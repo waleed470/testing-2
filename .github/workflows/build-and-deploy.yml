@@ -1,0 +1,415 @@
+name: Sequential Branch Processing (F1 to F9)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [trigger]
+
+jobs:
+  # F1 Processing - Part 1, 2, 3 sequentially
+  process_f1_part1:
+    name: F1 - Part 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F1 Part 1
+        run: |
+          echo "🔄 STARTING F1 - PART 1"
+          sleep 5
+          echo "✅ F1 - PART 1 COMPLETED"
+
+  process_f1_part2:
+    name: F1 - Part 2
+    runs-on: ubuntu-latest
+    needs: process_f1_part1
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F1 Part 2
+        run: |
+          echo "🔄 STARTING F1 - PART 2"
+          sleep 5
+          echo "✅ F1 - PART 2 COMPLETED"
+
+  process_f1_part3:
+    name: F1 - Part 3
+    runs-on: ubuntu-latest
+    needs: process_f1_part2
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F1 Part 3
+        run: |
+          echo "🔄 STARTING F1 - PART 3"
+          sleep 5
+          echo "✅ F1 - PART 3 COMPLETED"
+          echo "🎉 F1 COMPLETED ALL PARTS"
+
+  # F2 Processing - F1 complete hone ke baad start hoga
+  process_f2_part1:
+    name: F2 - Part 1
+    runs-on: ubuntu-latest
+    needs: process_f1_part3
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F2 Part 1
+        run: |
+          echo "🔄 STARTING F2 - PART 1"
+          sleep 5
+          echo "✅ F2 - PART 1 COMPLETED"
+
+  process_f2_part2:
+    name: F2 - Part 2
+    runs-on: ubuntu-latest
+    needs: process_f2_part1
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F2 Part 2
+        run: |
+          echo "🔄 STARTING F2 - PART 2"
+          sleep 5
+          echo "✅ F2 - PART 2 COMPLETED"
+
+  process_f2_part3:
+    name: F2 - Part 3
+    runs-on: ubuntu-latest
+    needs: process_f2_part2
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F2 Part 3
+        run: |
+          echo "🔄 STARTING F2 - PART 3"
+          sleep 5
+          echo "✅ F2 - PART 3 COMPLETED"
+          echo "🎉 F2 COMPLETED ALL PARTS"
+
+  # F3 Processing - F2 complete hone ke baad start hoga
+  process_f3_part1:
+    name: F3 - Part 1
+    runs-on: ubuntu-latest
+    needs: process_f2_part3
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F3 Part 1
+        run: |
+          echo "🔄 STARTING F3 - PART 1"
+          sleep 5
+          echo "✅ F3 - PART 1 COMPLETED"
+
+  process_f3_part2:
+    name: F3 - Part 2
+    runs-on: ubuntu-latest
+    needs: process_f3_part1
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F3 Part 2
+        run: |
+          echo "🔄 STARTING F3 - PART 2"
+          sleep 5
+          echo "✅ F3 - PART 2 COMPLETED"
+
+  process_f3_part3:
+    name: F3 - Part 3
+    runs-on: ubuntu-latest
+    needs: process_f3_part2
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F3 Part 3
+        run: |
+          echo "🔄 STARTING F3 - PART 3"
+          sleep 5
+          echo "✅ F3 - PART 3 COMPLETED"
+          echo "🎉 F3 COMPLETED ALL PARTS"
+
+  # F4 Processing - F3 complete hone ke baad start hoga
+  process_f4_part1:
+    name: F4 - Part 1
+    runs-on: ubuntu-latest
+    needs: process_f3_part3
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F4 Part 1
+        run: |
+          echo "🔄 STARTING F4 - PART 1"
+          sleep 5
+          echo "✅ F4 - PART 1 COMPLETED"
+
+  process_f4_part2:
+    name: F4 - Part 2
+    runs-on: ubuntu-latest
+    needs: process_f4_part1
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F4 Part 2
+        run: |
+          echo "🔄 STARTING F4 - PART 2"
+          sleep 5
+          echo "✅ F4 - PART 2 COMPLETED"
+
+  process_f4_part3:
+    name: F4 - Part 3
+    runs-on: ubuntu-latest
+    needs: process_f4_part2
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F4 Part 3
+        run: |
+          echo "🔄 STARTING F4 - PART 3"
+          sleep 5
+          echo "✅ F4 - PART 3 COMPLETED"
+          echo "🎉 F4 COMPLETED ALL PARTS"
+
+  # F5 Processing - F4 complete hone ke baad start hoga
+  process_f5_part1:
+    name: F5 - Part 1
+    runs-on: ubuntu-latest
+    needs: process_f4_part3
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F5 Part 1
+        run: |
+          echo "🔄 STARTING F5 - PART 1"
+          sleep 5
+          echo "✅ F5 - PART 1 COMPLETED"
+
+  process_f5_part2:
+    name: F5 - Part 2
+    runs-on: ubuntu-latest
+    needs: process_f5_part1
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F5 Part 2
+        run: |
+          echo "🔄 STARTING F5 - PART 2"
+          sleep 5
+          echo "✅ F5 - PART 2 COMPLETED"
+
+  process_f5_part3:
+    name: F5 - Part 3
+    runs-on: ubuntu-latest
+    needs: process_f5_part2
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F5 Part 3
+        run: |
+          echo "🔄 STARTING F5 - PART 3"
+          sleep 5
+          echo "✅ F5 - PART 3 COMPLETED"
+          echo "🎉 F5 COMPLETED ALL PARTS"
+
+  # F6 Processing - F5 complete hone ke baad start hoga
+  process_f6_part1:
+    name: F6 - Part 1
+    runs-on: ubuntu-latest
+    needs: process_f5_part3
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F6 Part 1
+        run: |
+          echo "🔄 STARTING F6 - PART 1"
+          sleep 5
+          echo "✅ F6 - PART 1 COMPLETED"
+
+  process_f6_part2:
+    name: F6 - Part 2
+    runs-on: ubuntu-latest
+    needs: process_f6_part1
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F6 Part 2
+        run: |
+          echo "🔄 STARTING F6 - PART 2"
+          sleep 5
+          echo "✅ F6 - PART 2 COMPLETED"
+
+  process_f6_part3:
+    name: F6 - Part 3
+    runs-on: ubuntu-latest
+    needs: process_f6_part2
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F6 Part 3
+        run: |
+          echo "🔄 STARTING F6 - PART 3"
+          sleep 5
+          echo "✅ F6 - PART 3 COMPLETED"
+          echo "🎉 F6 COMPLETED ALL PARTS"
+
+  # F7 Processing - F6 complete hone ke baad start hoga
+  process_f7_part1:
+    name: F7 - Part 1
+    runs-on: ubuntu-latest
+    needs: process_f6_part3
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F7 Part 1
+        run: |
+          echo "🔄 STARTING F7 - PART 1"
+          sleep 5
+          echo "✅ F7 - PART 1 COMPLETED"
+
+  process_f7_part2:
+    name: F7 - Part 2
+    runs-on: ubuntu-latest
+    needs: process_f7_part1
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F7 Part 2
+        run: |
+          echo "🔄 STARTING F7 - PART 2"
+          sleep 5
+          echo "✅ F7 - PART 2 COMPLETED"
+
+  process_f7_part3:
+    name: F7 - Part 3
+    runs-on: ubuntu-latest
+    needs: process_f7_part2
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F7 Part 3
+        run: |
+          echo "🔄 STARTING F7 - PART 3"
+          sleep 5
+          echo "✅ F7 - PART 3 COMPLETED"
+          echo "🎉 F7 COMPLETED ALL PARTS"
+
+  # F8 Processing - F7 complete hone ke baad start hoga
+  process_f8_part1:
+    name: F8 - Part 1
+    runs-on: ubuntu-latest
+    needs: process_f7_part3
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F8 Part 1
+        run: |
+          echo "🔄 STARTING F8 - PART 1"
+          sleep 5
+          echo "✅ F8 - PART 1 COMPLETED"
+
+  process_f8_part2:
+    name: F8 - Part 2
+    runs-on: ubuntu-latest
+    needs: process_f8_part1
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F8 Part 2
+        run: |
+          echo "🔄 STARTING F8 - PART 2"
+          sleep 5
+          echo "✅ F8 - PART 2 COMPLETED"
+
+  process_f8_part3:
+    name: F8 - Part 3
+    runs-on: ubuntu-latest
+    needs: process_f8_part2
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F8 Part 3
+        run: |
+          echo "🔄 STARTING F8 - PART 3"
+          sleep 5
+          echo "✅ F8 - PART 3 COMPLETED"
+          echo "🎉 F8 COMPLETED ALL PARTS"
+
+  # F9 Processing - F8 complete hone ke baad start hoga
+  process_f9_part1:
+    name: F9 - Part 1
+    runs-on: ubuntu-latest
+    needs: process_f8_part3
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F9 Part 1
+        run: |
+          echo "🔄 STARTING F9 - PART 1"
+          sleep 5
+          echo "✅ F9 - PART 1 COMPLETED"
+
+  process_f9_part2:
+    name: F9 - Part 2
+    runs-on: ubuntu-latest
+    needs: process_f9_part1
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F9 Part 2
+        run: |
+          echo "🔄 STARTING F9 - PART 2"
+          sleep 5
+          echo "✅ F9 - PART 2 COMPLETED"
+
+  process_f9_part3:
+    name: F9 - Part 3
+    runs-on: ubuntu-latest
+    needs: process_f9_part2
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Process F9 Part 3
+        run: |
+          echo "🔄 STARTING F9 - PART 3"
+          sleep 5
+          echo "✅ F9 - PART 3 COMPLETED"
+          echo "🎉 F9 COMPLETED ALL PARTS"
+
+  # Final Completion - Sab kuch complete hone ke baad
+  all_complete:
+    name: 🎉 All Processing Complete
+    runs-on: ubuntu-latest
+    needs: process_f9_part3
+    steps:
+      - name: All Branches Processed
+        run: |
+          echo "🎊 ALL BRANCHES PROCESSED SUCCESSFULLY!"
+          echo "✅ F1 → F2 → F3 → F4 → F5 → F6 → F7 → F8 → F9 COMPLETED"
+          echo "📊 Total: 9 branches × 3 parts each = 27 sequential jobs"
+          echo "🚀 Sequential processing completed successfully!"
